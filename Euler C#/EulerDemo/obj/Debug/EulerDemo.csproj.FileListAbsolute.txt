@@ -1,0 +1,40 @@
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\bin\Debug\EulerDemo.exe.config
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\bin\Debug\EulerDemo.exe
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\bin\Debug\EulerDemo.pdb
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\obj\Debug\EulerDemo.csproj.AssemblyReference.cache
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\obj\Debug\EulerDemo.Form1.resources
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\obj\Debug\EulerDemo.Properties.Resources.resources
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\obj\Debug\EulerDemo.csproj.GenerateResource.cache
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\obj\Debug\EulerDemo.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\obj\Debug\EulerDemo.exe
+C:\Users\Asus\Source\Repos\EulerDemo\EulerDemo\obj\Debug\EulerDemo.pdb
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\bin\Debug\EulerDemo.exe.config
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\bin\Debug\EulerDemo.exe
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\bin\Debug\EulerDemo.pdb
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.AssemblyReference.cache
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.Form1.resources
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.Properties.Resources.resources
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.GenerateResource.cache
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.CoreCompileInputs.cache
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.exe
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.pdb
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\bin\Debug\EulerDemo.exe.config
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\bin\Debug\EulerDemo.exe
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\bin\Debug\EulerDemo.pdb
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.AssemblyReference.cache
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\obj\Debug\EulerDemo.Properties.Resources.resources
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.GenerateResource.cache
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.CoreCompileInputs.cache
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\obj\Debug\EulerDemo.exe
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\obj\Debug\EulerDemo.pdb
+C:\Users\Dai Nam\OneDrive - Hochiminh City University of Education\Desktop\Euler C# - Copy\Euler C#\EulerDemo\obj\Debug\EulerDemo.Euler.resources
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\bin\Debug\EulerDemo.exe.config
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\bin\Debug\EulerDemo.exe
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\bin\Debug\EulerDemo.pdb
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.AssemblyReference.cache
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.Euler.resources
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.Properties.Resources.resources
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.GenerateResource.cache
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.exe
+C:\Users\Asus\OneDrive\Desktop\Euler C#\Euler C#\EulerDemo\obj\Debug\EulerDemo.pdb
